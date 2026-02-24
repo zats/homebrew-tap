@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       formula:
-        description: "Formula name (e.g., noisy)"
+        description: "Formula name (e.g., psst)"
         required: true
         type: string
       tag:
@@ -12,7 +12,7 @@ on:
         required: true
         type: string
       repository:
-        description: "Source repository (e.g., zats/noisy)"
+        description: "Source repository (e.g., zats/psst)"
         required: true
         type: string
 
